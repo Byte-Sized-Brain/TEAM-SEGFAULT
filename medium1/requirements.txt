@@ -1,0 +1,7 @@
+pandas
+matplotlib
+seaborn
+python-dotenv
+fpdf2
+jinja2
+numpy

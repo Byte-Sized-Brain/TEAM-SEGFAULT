@@ -1,0 +1,15 @@
+{
+  "flag_image": "class_7_img_12.png",
+  "original_prediction": "Sandal",
+  "corrected_prediction": "Sneaker",
+  "attack_epsilon": 0.01,
+  "attack_success": true,
+  "perturbation_stats": {
+    "epsilon": 0.01,
+    "perturbation_mean": 0.002400710480287671,
+    "perturbation_std": 0.006963114254176617,
+    "perturbation_max": 0.010000020265579224,
+    "perturbation_min": -0.01000000536441803
+  },
+  "message": "Successfully fooled model: Sandal \u2192 Sneaker"
+}
